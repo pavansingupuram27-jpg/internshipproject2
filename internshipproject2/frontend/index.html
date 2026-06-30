@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Automated Resume Parser</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <h2>Resume Parser</h2>
+          <p>AI-powered recruiting dashboard</p>
+        </div>
+        <nav>
+          <a href="/" class="active">Home</a>
+          <a href="/upload.html">Upload</a>
+          <a href="/results.html">Candidates</a>
+          <a href="/export/csv">Export CSV</a>
+        </nav>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <h1>Hiring Intelligence Dashboard</h1>
+          <button id="themeToggle">🌙</button>
+        </header>
+
+        <section class="hero card">
+          <div>
+            <h2>Automate resume screening with NLP</h2>
+            <p>Upload resumes, extract structured candidate details, and search through results in seconds.</p>
+            <a href="/upload.html" class="btn primary">Upload Resume</a>
+          </div>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <strong id="totalCandidates">0</strong>
+              <span>Total Candidates</span>
+            </div>
+            <div class="stat-card">
+              <strong id="skillsCount">0</strong>
+              <span>Skills Count</span>
+            </div>
+            <div class="stat-card">
+              <strong id="recentUploads">0</strong>
+              <span>Recent Uploads</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="section-title">
+            <h3>Quick Search</h3>
+          </div>
+          <div class="search-bar">
+            <input id="homeSearch" type="text" placeholder="Search by name, skill, or education" />
+            <button class="btn primary" onclick="searchCandidateFromHome()">Search</button>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="section-title">
+            <h3>Recent Candidates</h3>
+            <a href="/results.html">View All</a>
+          </div>
+          <div id="recentCandidates" class="candidate-list"></div>
+        </section>
+      </main>
+    </div>
+
+    <div id="toast" class="toast"></div>
+    <script src="/script.js"></script>
+  </body>
+</html>

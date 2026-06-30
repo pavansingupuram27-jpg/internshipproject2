@@ -1,0 +1,11 @@
+Flask
+Flask-CORS
+SQLAlchemy
+psycopg2-binary
+spacy
+pdfplumber
+python-docx
+Werkzeug
+python-dotenv
+pandas
+openpyxl

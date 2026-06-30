@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Candidate Results</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <h2>Resume Parser</h2>
+          <p>AI-powered recruiting dashboard</p>
+        </div>
+        <nav>
+          <a href="/">Home</a>
+          <a href="/upload.html">Upload</a>
+          <a href="/results.html" class="active">Candidates</a>
+          <a href="/export/csv">Export CSV</a>
+        </nav>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <h1>Candidate Search & Details</h1>
+          <button id="themeToggle">🌙</button>
+        </header>
+
+        <section class="card">
+          <div class="section-title">
+            <h3>Search Candidates</h3>
+          </div>
+          <div class="search-bar">
+            <input id="searchInput" type="text" placeholder="Search by name, skill, education, experience" />
+            <button class="btn primary" onclick="searchCandidate()">Search</button>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="section-title">
+            <h3>Candidate List</h3>
+          </div>
+          <div id="candidateList" class="candidate-list"></div>
+        </section>
+
+        <section class="card">
+          <div class="section-title">
+            <h3>Candidate Profile</h3>
+          </div>
+          <div id="candidateDetails" class="detail-panel">Select a candidate to view details.</div>
+        </section>
+      </main>
+    </div>
+
+    <div id="toast" class="toast"></div>
+    <div id="loader" class="loader hidden">
+      <div class="spinner"></div>
+    </div>
+    <script src="/script.js"></script>
+  </body>
+</html>

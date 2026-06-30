@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Upload Resume</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <h2>Resume Parser</h2>
+          <p>AI-powered recruiting dashboard</p>
+        </div>
+        <nav>
+          <a href="/">Home</a>
+          <a href="/upload.html" class="active">Upload</a>
+          <a href="/results.html">Candidates</a>
+          <a href="/export/csv">Export CSV</a>
+        </nav>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <h1>Upload & Parse Resume</h1>
+          <button id="themeToggle">🌙</button>
+        </header>
+
+        <section class="card upload-card">
+          <form id="uploadForm" class="upload-form">
+            <label class="upload-area" for="resumeFile">
+              <input id="resumeFile" type="file" accept=".pdf,.docx" required />
+              <span>Drop or browse for a PDF or DOCX resume</span>
+            </label>
+            <button type="submit" class="btn primary">Upload Resume</button>
+          </form>
+          <div id="uploadResult" class="result-box"></div>
+        </section>
+      </main>
+    </div>
+
+    <div id="toast" class="toast"></div>
+    <div id="loader" class="loader hidden">
+      <div class="spinner"></div>
+    </div>
+    <script src="/script.js"></script>
+  </body>
+</html>
